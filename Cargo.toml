@@ -1,0 +1,20 @@
+[package]
+name = "codex-sdk-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+async-stream = "0.3"
+async-trait = "0.1"
+codex-app-server-protocol = { git = "https://github.com/openai/codex.git", rev = "1dc3535e17666884800ada37d7eb94cf974d38fe" }
+codex-protocol = { git = "https://github.com/openai/codex.git", rev = "1dc3535e17666884800ada37d7eb94cf974d38fe" }
+futures-core = "0.3"
+futures-util = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["io-util", "macros", "process", "rt-multi-thread", "sync"] }
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+pretty_assertions = "1"
